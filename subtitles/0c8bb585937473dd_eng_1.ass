@@ -1,0 +1,63 @@
+[Script Info]
+Title: English (US)
+ScaledBorderAndShadow: yes
+Original Script: kodansha  [http://www.crunchyroll.com/user/kodansha]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78171718,-1,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78171718,-1,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78171718,-1,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: Top Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78171718,-1,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: Flashback,Trebuchet MS,24,&H00D9D9DB,&H000000FF,&H002E2E2F,&H78171718,-1,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Flashback Italics,Trebuchet MS,24,&H00D9D9DB,&H000000FF,&H002E2E2F,&H78171718,-1,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Flashback Top,Trebuchet MS,24,&H00D9D9DB,&H000000FF,&H002E2E2F,&H78171718,-1,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: Top Italics Lowered,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78171718,-1,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0035,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:45.96,0:00:47.75,Default,Sign,0000,0000,0000,,{\fad(200,0)\blur5\t(0,310,\blur0.3)\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFFFFFF&\t(560,561,\c&H6000E6&)\t(580,1000,\c&H0100D1&)\pos(320,345)}MF Ghost
+Dialogue: 0,0:01:53.61,0:01:54.21,Default,Sign,0000,0000,0000,,{\fad(200,300)\bord0\alpha&H20&\fax-0.02\fscy50\fscx150\shad0\b1\fnArial\blur6\p1\c&H001FFF&\pos(554,304.667)}m 0 0 l 100 0 100 100 0 100{\p0}
+Dialogue: 1,0:01:53.61,0:01:57.99,Default,Sign,0000,0000,0000,,{\fad(330,300)\bord0.5\shad1.5\b1\fnArial\blur0.3\fax-0.15\3c&H5B5B5B&\t(4050,4620,\blur5)\pos(553,302.667)}The Genius\NAwakens
+Dialogue: 0,0:07:31.65,0:07:37.12,Default,Sign,0000,0000,0000,,{\bord2.5\fs22\fax0.03\b1\fnArial Black\fscx90\shad0\frz13.17\pos(109.333,110)\3c&H454239&\c&HFFFDF2&}Start Time
+Dialogue: 0,0:07:31.65,0:07:37.12,Default,Sign,0000,0000,0000,,{\bord2.5\fs22\fax0.03\b1\fnArial Black\fscx90\shad0\frz13.17\3c&H454239&\c&HFFFDF2&\pos(258.666,73.334)}Car Number
+Dialogue: 0,0:07:31.65,0:07:37.12,Default,Sign,0000,0000,0000,,{\bord2.5\fs22\fax0.03\b1\fnArial Black\fscx90\shad0\frz13.17\3c&H454239&\c&HFFFDF2&\pos(418,35.334)}Driver
+Dialogue: 0,0:07:31.65,0:07:37.12,Default,Sign,0000,0000,0000,,{\bord2.5\fs18\fax0.03\b1\fnArial Black\fscx90\shad0\frz13.17\3c&H454239&\c&HFFFDF2&\pos(433.333,82.667)}Takehara Yuto
+Dialogue: 0,0:07:31.65,0:07:37.12,Default,Sign,0000,0000,0000,,{\bord2.5\fs18\fax0.03\b1\fnArial Black\fscx90\shad0\frz13.17\3c&H454239&\c&HFFFDF2&\pos(453.334,139.333)}Hayami Takeru
+Dialogue: 0,0:07:31.65,0:07:37.12,Default,Sign,0000,0000,0000,,{\bord2.5\fs18\fax0.03\b1\fnArial Black\fscx90\shad0\frz13.17\3c&H454239&\c&HFFFDF2&\pos(479.333,193.333)}Katagiri Kanata
+Dialogue: 0,0:07:31.65,0:07:37.12,Default,Sign,0000,0000,0000,,{\bord2.5\fs18\fax0.03\b1\fnArial Black\fscx90\shad0\frz13.17\3c&H454239&\c&HFFFDF2&\pos(496.667,250.666)}Kikuchi Yuuki
+Dialogue: 0,0:07:31.65,0:07:37.12,Default,Sign,0000,0000,0000,,{\bord2.5\fs18\fax0.03\b1\fnArial Black\fscx90\shad0\frz13.17\3c&H454239&\c&HFFFDF2&\pos(520.666,310.667)}Yajiri Susumu
+Dialogue: 0,0:07:31.65,0:07:37.12,Default,Sign,0000,0000,0000,,{\bord2.5\fs18\fax0.03\b1\fnArial Black\fscx90\shad0\3c&H454239&\c&HFFFDF2&\frz15.27\pos(598,344.667)}Watase\NShinobu
+Dialogue: 0,0:10:11.02,0:10:11.35,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(-140,218,200,218)}MF Ghost
+Dialogue: 0,0:10:11.35,0:10:11.56,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(200,218,340,218)}MF Ghost
+Dialogue: 0,0:10:11.56,0:10:11.77,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(340,218,420,218)}MF Ghost
+Dialogue: 0,0:10:11.77,0:10:12.77,Default,Sign,0000,0000,0000,,{\fad(0,300)\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(420,218,440,218,0,200)}MF Ghost
+Dialogue: 1,0:10:12.56,0:10:15.07,Default,Sign,0000,0000,0000,,{\fad(530,0)\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&H0100D1&\pos(440,218)}MF Ghost
+Dialogue: 0,0:10:16.11,0:10:16.44,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(-140,218,200,218)}MF Ghost
+Dialogue: 0,0:10:16.44,0:10:16.65,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(200,218,340,218)}MF Ghost
+Dialogue: 0,0:10:16.65,0:10:16.86,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(340,218,420,218)}MF Ghost
+Dialogue: 0,0:10:16.86,0:10:20.07,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(420,218,440,218,0,200)}MF Ghost
+Dialogue: 0,0:11:39.07,0:11:44.53,Default,Sign,0000,0000,0000,,{\fnArial\bord0\shad0\an8\fax-0.05\blur0.3\c&H242825&\fs12\frz354.2\pos(225,18)}Order
+Dialogue: 0,0:11:39.07,0:11:44.53,Default,Sign,0000,0000,0000,,{\fnArial\bord0\shad0\an8\blur0.3\fax-0.05\c&H242825&\fs12\frz354.2\pos(400,35)}Table
+Dialogue: 0,0:11:39.07,0:11:44.53,Default,Sign,0000,0000,0000,,{\fnArial\bord0\shad0\an8\blur0.3\fax-0.05\c&H242825&\fs12\pos(463.333,41.333)\frz355.1}People
+Dialogue: 0,0:11:39.07,0:11:44.53,Default,Sign,0000,0000,0000,,{\fnArial Black\fscx90\bord0\shad0\an8\blur0.3\fax-0.08\c&H242825&\fs28\pos(252,34.667)\frz355.3}Purchase
+Dialogue: 0,0:11:39.07,0:11:44.53,Default,Sign,0000,0000,0000,,{\fnArial\bord0\shad0\blur0.3\fax-0.05\c&H242825&\fs12\frz354.2\pos(260,75.333)}Item
+Dialogue: 0,0:11:39.07,0:11:44.53,Default,Sign,0000,0000,0000,,{\fnArial\bord0\shad0\blur0.3\fax-0.05\c&H242825&\fs12\frz354.2\pos(357,84.667)}Quantity
+Dialogue: 0,0:11:39.07,0:11:44.53,Default,Sign,0000,0000,0000,,{\fnArial\bord0\shad0\blur0.3\fax-0.05\c&H242825&\fs12\frz354.2\pos(432,92)}Price
+Dialogue: 0,0:11:39.07,0:11:44.53,Default,Sign,0000,0000,0000,,{\bord2\shad0\blur0.3\fax-0.05\c&H666966&\fs12\3c&HFCFFFC&\pos(260,112.667)\frz354.5}Iced Coffee
+Dialogue: 0,0:11:39.07,0:11:44.53,Default,Sign,0000,0000,0000,,{\bord2\shad0\blur0.3\fax-0.05\c&H666966&\fs12\3c&HFCFFFC&\pos(256,139.333)\frz355.4}Orange Juice
+Dialogue: 0,0:11:39.07,0:11:44.53,Default,Sign,0000,0000,0000,,{\bord2\shad0\blur0.3\fax-0.05\c&H666966&\fs12\3c&HFCFFFC&\pos(247.333,171.333)\frz355}Iced Tea
+Dialogue: 0,0:11:39.07,0:11:44.53,Default,Sign,0000,0000,0000,,{\bord2\shad0\blur0.3\fax-0.05\c&H666966&\fs12\3c&HFCFFFC&\frz355.4\pos(242,203.333)}Shortcake
+
